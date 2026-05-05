@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aditya 😏</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #0f0f0f;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    .card {
+      padding: 40px;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.05);
+      box-shadow: 0 0 25px rgba(255,0,100,0.3);
+      max-width: 420px;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+    }
+
+    #funny {
+      font-size: 1.2rem;
+      color: #ffcc00;
+      margin-top: 15px;
+      min-height: 40px;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      background: #ff0066;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ff3385;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h1 id="mainText">Loading your data... 👀</h1>
+  <div id="funny"></div>
+  <button class="hidden" id="btn" onclick="roast()">Click if you're still stalking 😏</button>
+  <p>⚡ ಆದಿತ್ಯ ⚡</p>
+</div>
+
+<script>
+  const roasts = [
+    "Still here? Bro get a life 😂",
+    "You again?? Rent free in your head 😏",
+    "FBI couldn’t find me, but you still trying 🤡",
+    "At this point you're my biggest fan 🥲",
+    "Scrolling this much? Your thumb must be tired 💀"
+  ];
+
+  // Your EXACT line (no change)
+  setTimeout(() => {
+    document.getElementById("mainText").innerHTML =
+      "Don't wate your time stalking me, ain't saving you.......!!!";
+    document.getElementById("btn").classList.remove("hidden");
+  }, 2000);
+
+  function roast() {
+    const random = Math.floor(Math.random() * roasts.length);
+    document.getElementById("funny").innerText = roasts[random];
+  }
+</script>
+
+</body>
+</html>
